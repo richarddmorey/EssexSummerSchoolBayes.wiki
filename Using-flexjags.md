@@ -12,7 +12,7 @@ What you'll find here:
 ![the interface](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/chains.png)
 
 
-**flexjags** is an R package that uses [rmarkdown](https://rmarkdown.rstudio.com), [shiny](https://shiny.rstudio.com), and [JAGS](http://mcmc-jags.sourceforge.net) (with [rjags](https://cran.r-project.org/web/packages/rjags/index.html)) to provide a simple interface to BUGS sampling. It is meant for teaching Bayesian inference; in particular, it is meant to be used in classroom and lab situations where being able to change and try code with minimal effort.
+**flexjags** is an R package that uses [rmarkdown](https://rmarkdown.rstudio.com), [shiny](https://shiny.rstudio.com), and [JAGS](http://mcmc-jags.sourceforge.net) (with [rjags](https://cran.r-project.org/web/packages/rjags/index.html)) to provide a simple interface to BUGS sampling. It is meant for teaching Bayesian inference; in particular, it is meant to be used in classroom and lab situations where it is important to be able to change and try code with minimal effort.
 
 Main benefits:
 
