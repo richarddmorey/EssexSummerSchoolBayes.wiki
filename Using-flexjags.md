@@ -1,11 +1,11 @@
 
 What you'll find here:
 
-* [What is  **flexjags**?](#What-is-flexjags?)
-* [Installing **flexjags**](#Installing-flexjags)
-* [Running **flexjags**](#Running-flexjags)
-* [Using **flexjags**](#Using-flexjags)
-* [Creating example packs for **flexjags**](#Creating-example-packs-for-flexjags)
+* [What is  **flexjags**?](#what-is-flexjags)
+* [Installing **flexjags**](#installing-flexjags)
+* [Running **flexjags**](#running-flexjags)
+* [Using **flexjags**](#using-flexjags)
+* [Creating example packs for **flexjags**](#creating-example-packs-for-flexjags)
 
 # What is **flexjags**?
 
