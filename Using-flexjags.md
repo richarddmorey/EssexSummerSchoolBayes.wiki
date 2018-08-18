@@ -21,6 +21,8 @@ Main benefits:
 * Provides the basic, simple plots necessary for understanding MCMC results
 * "Example packs" can be created with all necessary files for a course/lab
 
+First, a warning: **flexjags** is meant for running locally on a computer on which you have permission to run arbitrary R code. Allowing **flexjags** to be accessed on a server and allowing others to run arbitrary R code (as **flexjags** allows) is a security risk.
+
 # Installing **flexjags**
 
 If you've installed the R package [`devtools`](https://cran.r-project.org/web/packages/devtools/index.html), you can install **flexjags** directly from GitHub.
