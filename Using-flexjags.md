@@ -180,11 +180,11 @@ default:
   default_var: "alpha[1]"
 ```
 
-* `title`: A title for the example pack, to be shown in the menu. By default, the folder name is taken as the title
-* `iterations`: MCMC iterations to take. The first element of the array is the default setting 
-* `update`: MCMC iterations between progress updates. The first element of the array is the default setting
-* `eliminate_data`:  Whether to eliminate variables defined in the data from the JAGS output
-* `render_output`: Whether to render and display data and post sampling output and plots
-* `default_var`: The name of the default variable to display after the first set of samples are taken
+* `title` (character): A title for the example pack, to be shown in the menu. By default, the folder name is taken as the title
+* `iterations` (integer array): MCMC iterations to take. The first element of the array is the default setting 
+* `update` (integer array): MCMC iterations between progress updates. The first element of the array is the default setting
+* `eliminate_data` (logical):  Whether to eliminate variables defined in the data from the JAGS output
+* `render_output` (logical): Whether to render and display data and post sampling output and plots
+* `default_var` (character): The name of the default variable to display after the first set of samples are taken
 
 The defaults can be found in the [package `config.yml`](https://github.com/richarddmorey/EssexSummerSchoolBayes/blob/master/shiny_demo/flexjags/flexjags/inst/Rmd/config.yml).
