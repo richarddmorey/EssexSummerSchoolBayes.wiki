@@ -37,15 +37,15 @@ The `run_flexjags()` command will run **flexjags** with the default example pack
 flexjags::run_flexjags()
 ```
 
+The interface should look something like this:
+
+![flexjags](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/desc.png)
+
 Alternatively, if you've created or obtained a directory containing example packs, you can specify the folder containing them using the `pack_dir` argument and **flexjags** will load them into its menu:
 
 ```
 flexjags::run_flexjags( pack_dir = PACK_DIR )
 ```
-
-The interface should look something like this:
-
-![flexjags](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/desc.png)
 
 # Using **flexjags**
 
@@ -188,4 +188,3 @@ default:
 * `default_var`: The name of the default variable to display after the first set of samples are taken
 
 The defaults can be found in the [package `config.yml`](https://github.com/richarddmorey/EssexSummerSchoolBayes/blob/master/shiny_demo/flexjags/flexjags/inst/Rmd/config.yml).
-
