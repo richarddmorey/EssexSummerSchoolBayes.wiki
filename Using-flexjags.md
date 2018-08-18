@@ -9,6 +9,9 @@ What you'll find here:
 
 # What is **flexjags**?
 
+![the interface](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/chains.png)
+
+
 **flexjags** is an R package that uses [rmarkdown](https://rmarkdown.rstudio.com), [shiny](https://shiny.rstudio.com), and [JAGS](http://mcmc-jags.sourceforge.net) (with [rjags](https://cran.r-project.org/web/packages/rjags/index.html)) to provide a simple interface to BUGS sampling. It is meant for teaching Bayesian inference; in particular, it is meant to be used in classroom and lab situations where being able to change and try code with minimal effort.
 
 Main benefits:
@@ -42,11 +45,14 @@ flexjags::run_flexjags( pack_dir = PACK_DIR )
 
 The interface should look something like this:
 
-![flexjags interface](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/flexjags.png)
+![flexjags](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/desc.png)
 
 # Using **flexjags**
 
 ## Sidebar
+
+![the interface](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/sidebar.png)
+
 
 Select an example pack from the example pack menu to load that pack. All necessary JAGS and R code for that example will be loaded under the corresponding tabs.
 
@@ -65,6 +71,9 @@ The sidebar contains the basic settings related to the sampling process:
 
 Contains the description of the example pack.
 
+![description tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/desc.png)
+
+
 ## Chains
 
 Shows the basic plots of the MCMC samples for the selected variable (or the first variable if more than one are selected). 
@@ -73,25 +82,43 @@ Shows the basic plots of the MCMC samples for the selected variable (or the firs
 * Bottom left: The kernel density estimate, with 2.5% of the area in each tail coloured in red.
 * Bottom right: The [autocorrelation function plot](https://www.rdocumentation.org/packages/stats/versions/3.5.1/topics/acf), showing the correlation between samples at various lags.
 
+![chains tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/chains.png)
+
+
 ## Univariate
 
 Shows posterior means and central credible intervals for all selected parameters. Thick lines are 50% intervals; thin lines are 95% intervals. Plots are created using [`bayesplot::mcmc_intervals`](https://cran.r-project.org/web/packages/bayesplot/vignettes/plotting-mcmc-draws.html#posterior-uncertainty-intervals).
+
+![univariate tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/univariate.png)
+
 
 ## Bivariate
 
 Shows univariate and bivariate posterior densities for all selected parameters. Plots are created using [`bayesplot::mcmc_pairs`](https://cran.r-project.org/web/packages/bayesplot/vignettes/plotting-mcmc-draws.html#bivariate-plots).
 
+![bivariate tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/bivariate.png)
+
+
 ## Summaries
 
 Posterior means, standard deviations, quantiles, etc. as calculated using the [`coda::summary.mcmc`](https://www.rdocumentation.org/packages/coda/versions/0.19-1/topics/summary.mcmc) function.
+
+![summaries tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/summaries.png)
+
 
 ## JAGS code
 
 A text box containing the complete JAGS code used for sampling. This code can be edited, and the edited code will be used when the "▶ Sample" button is next clicked.
 
+![jags code tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/jags_code.png)
+
+
 ## JAGS inits
 
 A text box containing R code for defining an object called `inits` that contains the initialization information for JAGS. This object will be passed to `rjags::jags.model`. See the [help for `rjags::jags.model`](https://www.rdocumentation.org/packages/rjags/versions/4-6/topics/jags.model) for more details. 
+
+![jags inits tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/jags_inits.png)
+
 
 ## Data
 
@@ -101,6 +128,7 @@ If "Render output" is selected, then the code will be run as an rmarkdown report
 
 **The code in this block is evaluated as is.** For this reason, **flexjags** should only be run on one's own computer, and not used on a server where execution of arbitrary code might be a security risk.
 
+![data tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/data.png)
 
 
 
@@ -111,6 +139,8 @@ A text box containing R code for to be run after sampling is completed. Samples 
 If "Render output" is selected, then the code will be run as an rmarkdown report and the results, including any output or plots, will be shown in the right panel. See the [knitr spin](https://yihui.name/knitr/demo/stitch/) syntax for how to use comments to specify plot sizes and text.
 
  **The code in this block is evaluated as is.** For this reason, **flexjags** should only be run on one's own computer, and not used on a server where execution of arbitrary code might be a security risk.
+
+![post-sampling tab](https://github.com/richarddmorey/EssexSummerSchoolBayes/raw/master/shiny_demo/flexjags/img/post.png)
 
 
 
