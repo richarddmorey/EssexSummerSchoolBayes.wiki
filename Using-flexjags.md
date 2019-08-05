@@ -28,7 +28,9 @@ First, a warning: **flexjags** is meant for running locally on a computer on whi
 If you've installed the R package [`devtools`](https://cran.r-project.org/web/packages/devtools/index.html), you can install **flexjags** directly from GitHub.
 
 ```
-devtools::install_github("richarddmorey/EssexSummerSchoolBayes", subdir = "shiny_demo/flexjags/flexjags/")
+devtools::install_github("richarddmorey/EssexSummerSchoolBayes",
+    subdir = "shiny_demo/flexjags/flexjags", 
+    dependencies = TRUE)
 ```
 
 # Running **flexjags**
